@@ -1,0 +1,63 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background-color: black;
+    color: aliceblue;
+    padding: 20px 0;
+    text-align: center;
+}
+ul{
+    list-style-type: none;
+}                                 
+ ul li{
+    display: inline;
+    margin-right: 20px;
+
+}
+ul li a{
+    text-decoration: none;
+    color:white;
+    font-size: 20px;
+    font-weight: bold;
+}
+#food{
+    display: flex;
+    justify-content: space-around;
+    background-color:rgb(176, 35, 122);
+    height: 600px;
+
+}
+.biriyani{
+    border: 5px solid;
+    margin: 30px;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    background-color: royalblue;
+    color: white;
+    height: 500px;
+    width: 250px;
+    box-sizing: border-box;
+}
+button{
+    background-color: rgb(68, 48, 129);
+    color: azure;
+    border-radius: 5px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: black;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
